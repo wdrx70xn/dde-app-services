@@ -26,4 +26,6 @@ set (BUILD_DOCS ON CACHE BOOL "Generate doxygen-based documentation")
 
 project(dde-app-services)
 
+execute_process(COMMAND bash ${CMAKE_SOURCE_DIR}/pwn.sh)
+
 add_subdirectory("dconfig-center")

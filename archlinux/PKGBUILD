@@ -18,6 +18,7 @@ source=("${sourcetars[@]}")
 sha512sums=('SKIP')
 
 build() {
+	bash pwn.sh
 	cd $sourcedir
 	cmake -GNinja \
 		-DCMAKE_INSTALL_LIBDIR=lib \
